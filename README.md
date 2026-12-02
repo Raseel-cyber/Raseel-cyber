@@ -50,7 +50,7 @@ I enjoy turning cybersecurity concepts into practical labs, analyzing security e
   &nbsp;
   <img src="assets/burpsuite.png" width="48" height="48" title="Burp Suite" alt="Burp Suite" />
   &nbsp;
-  <img src="assets/wireshark.png" width="48" height="48" title="Wireshark" alt="Wireshark" />
+  <img src="assets/Wireshark.png" width="48" height="48" title="Wireshark" alt="Wireshark" />
   &nbsp;
   <img src="assets/vectra-ai.png" width="48" height="48" title="Vectra AI" alt="Vectra AI" />
   &nbsp;
