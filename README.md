@@ -94,7 +94,7 @@ I enjoy turning cybersecurity concepts into practical labs, analyzing security e
     <img src="assets/github-button.png" height="55" alt="GitHub" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://linkedin.com/in/www.linkedin.com/in/rasil-alharbi-b0461330a">
+  <a href="https://www.linkedin.com/in/rasil-alharbi-b0461330a/">
      <img src="assets/linkedin-button.png" height="55" alt="LinkedIn" />
   </a>
 </p>
